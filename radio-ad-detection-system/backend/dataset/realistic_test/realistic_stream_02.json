@@ -1,0 +1,17 @@
+[
+  {
+    "start_sec": 0.0,
+    "end_sec": 35.0,
+    "expected_class": "Advertisement"
+  },
+  {
+    "start_sec": 35.0,
+    "end_sec": 42.0,
+    "expected_class": "Jingle"
+  },
+  {
+    "start_sec": 42.0,
+    "end_sec": 55.0,
+    "expected_class": "Music"
+  }
+]
